@@ -1,0 +1,8 @@
+# Terraform
+*.tfvars
+*.tfvars.json
+.terraform/
+
+# Python
+__pycache__/
+*.pyc
